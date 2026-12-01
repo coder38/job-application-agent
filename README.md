@@ -61,7 +61,7 @@ These rules come with hand-run [test scenarios](tests/scenarios.md) drawn from p
 - **Careful form filling.** You attach the resume (ideally with the site's "Autofill with resume"), then the agent checks and fixes fields, asks all screening questions in one message, and stops before Submit.
 - **Application tracker.** Optional spreadsheet or CSV that prevents duplicate applications and tracks follow-ups. A job is marked *Applied* only when you say so.
 - **Gap alerts on every job.** When a job asks for a skill, tool, or exam you could pick up on your own, it tells you right with that job: required or preferred, realistic effort and cost, and a first step. Gaps only an employer can close (such as a sponsored certification) are named separately.
-- **Optional extras, only when you ask:** referral suggestions (people the job site already shows you, with draft messages you send yourself), follow-up dates, role-specific interview prep, and a *Career Intelligence Report* with evidence-based skill gaps and a 30/60/90-day plan.
+- **Optional extras, only when you ask:** referral suggestions (people the job site already shows you, with draft messages you send yourself), follow-up dates, interview prep with a STAR story bank and one-question-at-a-time mock interviews (voice-friendly), cover letters only when a form needs one, and a *Career Intelligence Report* with evidence-based skill gaps and a 30/60/90-day plan.
 
 ## How it works
 

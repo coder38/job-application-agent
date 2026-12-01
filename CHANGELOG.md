@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.3.0] - 2026-12-01
+
+- Interview prep (`references/interview-prep.md`): a one-page prep sheet with likely questions, resume probes and a STAR story bank built only from the resume; a mock interview mode that asks one question at a time and gives feedback on structure, length, results and overclaiming; voice-friendly practice; calendar-aware reply drafts for interview scheduling and thank-you notes (never sent without OK).
+- Cover letters: short and truthful, written only when a form requires one or the user asks.
+- Role suggestions: optional 2-3 sentence career story for LinkedIn and "tell me about yourself".
+
 ## [0.2.2] - 2026-11-13
 
 ### Changed
