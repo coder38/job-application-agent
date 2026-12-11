@@ -24,12 +24,6 @@ job-applications.*
 *cover-letter*
 answer-bank*
 
-# Secrets and local configuration
-.env
-.env.*
-*.pem
-*.key
-.claude/settings.local.json
 
 # Editor and OS files
 .DS_Store

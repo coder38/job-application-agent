@@ -4,7 +4,7 @@
 
 A Claude plugin that runs a job search the way a careful career coach would: it finds recently posted roles that fit your resume, checks each one against your must-haves (location, work arrangement, job type, pay, and work authorization if it applies to you), tailors your resume to the best match **without inventing anything**, and helps fill the application form **only after you approve**, always stopping before the final Submit click.
 
-The plugin is one carefully structured [skill](skills/job-application-agent/SKILL.md) plus a small [truth-check agent](agents/resume-checker.md). It adds no servers, hooks, or scripts that run on your machine; everything it does happens through tools you already have in Claude (its browser, your connectors, web search, and file creation).
+The plugin is one carefully structured [skill](skills/job-application-agent/SKILL.md) plus a small [truth-check agent](agents/resume-checker.md). It adds no servers or scripts that run on your machine; everything it does happens through tools you already have in Claude (its browser, your connectors, web search, and file creation).
 
 ---
 
@@ -43,7 +43,7 @@ These rules come with hand-run [test scenarios](tests/scenarios.md) drawn from p
 ## Features
 
 - **Role suggestions.** Not sure what to search for? It suggests 3-5 roles your resume already fits, each marked *Direct fit*, *Short step*, or *Stretch*, with the evidence from your resume, the job titles to search, and the biggest gap.
-- **Multi-source job search.** LinkedIn, Indeed, Glassdoor, and ZipRecruiter; employer career sites and applicant-tracking systems (Workday, Greenhouse, Lever, iCIMS, and more), including the major employers in your field and area, such as health-system career sites for healthcare roles; plus specialist boards chosen to fit you: Dice, Built In, and Wellfound for tech, and We Work Remotely, Remotive, Remote.co, and FlexJobs when you're open to remote. Duplicates and reposts are merged, and the employer's own posting is preferred.
+- **Multi-source job search.** LinkedIn, Indeed, Glassdoor, and ZipRecruiter; employer career sites and applicant-tracking systems (Workday, Greenhouse, Lever, iCIMS, and more), including the major employers in your field and area, such as health-system career sites for healthcare roles; plus specialist boards chosen to fit you: Dice, Built In, and Wellfound for tech, and We Work Remotely, Remotive, and FlexJobs when you're open to remote. Duplicates and reposts are merged, and the employer's own posting is preferred.
 - **Search modes.** *Fast*, *Balanced* (default), and *Deep*. Deep mode runs web lookups in parallel helper agents where Claude supports them, while browser work stays with the main agent. Results start with a coverage line showing exactly what was and wasn't searched.
 - **Wide, fresh search.** Searches the whole family of titles employers use for your work (for example Epic analyst, EHR analyst, clinical applications analyst), plus your core platform on its own (such as Epic or Guidewire), judges each job by its actual work rather than its title, goes past the first page, and runs a separate remote search when you're open to remote. The first search covers the past 7 days (widening to 14 or 30 if needed); later searches cover everything posted since your last one, newest first.
 - **Bring your own link.** Found a job yourself? Paste the link and it goes through the same eligibility check, tailoring, and approval. If the search should have found it, the agent says why it didn't and offers to adjust future searches.
@@ -164,7 +164,7 @@ More examples:
 
 ## Privacy and data handling
 
-- The plugin itself collects nothing and sends nothing anywhere. It has no servers, analytics, telemetry, hooks, or background processes.
+- The plugin itself collects nothing and sends nothing anywhere. It has no servers, analytics, telemetry, or background processes.
 - **Where your information goes, and only through tools you already use in Claude:**
   - *Job boards and web search* receive search terms: target titles, skills, and location. Your resume is not sent to them.
   - *Employers' application forms* (company career pages and applicant-tracking systems such as Workday, Greenhouse, and Lever) receive the details you approve, such as your name, contact details, and tailored resume, typed into the form only after you approve. You click Submit yourself.

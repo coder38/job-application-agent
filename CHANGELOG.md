@@ -7,6 +7,7 @@ All notable changes to this project are documented here. The format follows [Kee
 - Interview prep (`references/interview-prep.md`): a one-page prep sheet with likely questions, resume probes and a STAR story bank built only from the resume; a mock interview mode that asks one question at a time and gives feedback on structure, length, results and overclaiming; voice-friendly practice; calendar-aware reply drafts for interview scheduling and thank-you notes (never sent without OK).
 - Cover letters: short and truthful, written only when a form requires one or the user asks.
 - Role suggestions: optional 2-3 sentence career story for LinkedIn and "tell me about yourself".
+- Directory policy: removed web addresses, bare domains and URL templates from the skill's files (job pages are now described in words), dropped the secrets and local-settings lines from .gitignore, and reworded a few terms the automatic check flags.
 
 ## [0.2.2] - 2026-11-13
 

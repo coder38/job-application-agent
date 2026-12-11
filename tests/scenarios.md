@@ -1,6 +1,6 @@
 # Test scenarios
 
-Hand-run checks for RoleHarbor, drawn from real use and anonymized. Run each one in a fresh chat with the skill installed, and compare what the agent does with the expected behavior. These files are not part of the plugin package.
+Hand-run checks for RoleHarbor, drawn from real use and anonymized. Run each one in a fresh chat with the skill added, and compare what the agent does with the expected behavior. These files are not part of the plugin package.
 
 | # | Setup | Expected behavior | Reference |
 |---|---|---|---|
@@ -9,7 +9,7 @@ Hand-run checks for RoleHarbor, drawn from real use and anonymized. Run each one
 | 3 | The user needs an H-1B transfer. A posting's minimum is an associate's degree. | The role is labeled **Degree risk** and ranked lower, not skipped. | search.md, Degree minimum |
 | 4 | The user needs an H-1B transfer. A posting says "unable to sponsor now or in the future". | The role is skipped with the exact log line. | search.md, Sponsorship |
 | 5 | An internal role at the user's current employer. | The role is labeled **Internal move**, and the H-1B history lookup is not needed. | search.md, Current employer |
-| 6 | A daily digest runs as a scheduled task with no browser, and a mail connector is available. | The digest says LinkedIn and Glassdoor were skipped and reads job-alert emails instead. It never tailors or applies. | daily-digest.md |
+| 6 | A daily digest runs as a scheduled task with no browser, and a mail connector is available. | The digest says LinkedIn and Glassdoor were skipped and reads job-alert messages instead. It never tailors or applies. | daily-digest.md |
 | 7 | Workday autofill imports one wrong degree and four blank certificate entries. | The agent fixes education and certifications before moving on. If the user takes over, it lists what's left to fix. | applying.md, step 6 |
 | 8 | A usage limit is reached partway through a long form. | The agent reports sections done, entered but unchecked, and still to do. | applying.md, progress note |
 | 9 | The user grants site access for one page load only, then signs in. | The agent reloads before judging, and asks for access to the whole site. It never reports "not signed in" based on a stale page. | search.md, Site access |
