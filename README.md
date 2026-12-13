@@ -121,16 +121,12 @@ Or from inside a session:
 /plugin install job-application-agent@job-application-agent
 ```
 
-To try it for one session without installing: clone the repository and run `claude --plugin-dir ./job-application-agent`.
-
 ### Claude app (claude.ai web and desktop, including Cowork)
 
 - **As a plugin:** download `roleharbor-plugin.zip` from the latest release, then Customize → Plugins → Add → **Upload plugin**. You can also add this GitHub repository as a marketplace under Customize → Plugins.
 - **As a skill only:** download `roleharbor-skill.zip` from the latest release (or build it the same way), then Customize → Skills → **+** → Create skill → **Upload a skill**. Skills work on every plan, including Free.
 
 On Team and Enterprise plans, an admin may need to allow uploaded plugins or skills.
-
-**About a warning you may see:** when you add this repository as a marketplace, Claude may warn that `plugin.json` has unrecognized keys `privacyPolicyUrl` and `supportUrl`. These are listing fields that the Claude plugin directory reads; Claude simply ignores them when loading the plugin. It's safe to continue.
 
 ## Usage
 
@@ -192,11 +188,8 @@ See [PRIVACY.md](PRIVACY.md) for details.
 
 ```
 job-application-agent/
-├── .claude-plugin/
-│   ├── plugin.json          # Plugin manifest
-│   └── marketplace.json     # Lets this repo act as its own marketplace
-├── agents/
-│   └── resume-checker.md    # Lightweight truth-check agent (fast model, read-only)
+├── .claude-plugin/          # Plugin manifest and marketplace listing
+├── agents/                  # Lightweight truth-check helper (fast model, read-only)
 ├── skills/
 │   └── job-application-agent/
 │       ├── SKILL.md         # Core workflow, approval pauses, truth and safety rules
@@ -218,15 +211,6 @@ job-application-agent/
 ├── PRIVACY.md
 └── README.md
 ```
-
-## Development
-
-```bash
-claude plugin validate --strict .            # validate plugin + marketplace
-claude --plugin-dir .                        # try it in a session
-```
-
-Bump `version` in `.claude-plugin/plugin.json` with every release so installed copies update.
 
 ## License
 

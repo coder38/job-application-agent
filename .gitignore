@@ -9,7 +9,6 @@ dist/
 *.doc
 *.csv
 *.xlsx
-job-agent-profile.md
 job-applications.*
 *resume*.pdf
 *resume*.docx
@@ -22,7 +21,6 @@ job-applications.*
 # ...except the skill's own reference files
 !skills/job-application-agent/references/*.md
 *cover-letter*
-answer-bank*
 
 
 # Editor and OS files
@@ -30,7 +28,5 @@ answer-bank*
 Thumbs.db
 desktop.ini
 __MACOSX/
-.vscode/
-.idea/
 *.swp
 *~

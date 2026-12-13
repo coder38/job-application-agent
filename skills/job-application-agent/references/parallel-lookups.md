@@ -25,8 +25,8 @@ Launch all helpers at once, in a single turn, and keep driving the browser sourc
 > **Employers or queries:** [list]
 >
 > Return only a table, one row per item:
-> - **Postings:** employer, exact job title, location and arrangement, date posted (or "unknown"), the exact URL you opened (never build or guess one), and one line on why it may fit.
-> - **H-1B history:** employer as filed (legal entity), filings in the latest full year and the trend over about 3 years, similar job titles seen (yes/no), any suspension or investigation with date and source, and the source URLs.
+> - **Postings:** employer, exact job title, location and arrangement, date posted (or "unknown"), the exact page address you opened (never build or guess one), and one line on why it may fit.
+> - **H-1B history:** employer as filed (legal entity), filings in the latest full year and the trend over about 3 years, similar job titles seen (yes/no), any suspension or investigation with date and source, and the source pages.
 >
 > Mark anything you couldn't verify as "not verified". Don't rank, don't summarize beyond the table, and don't add employers that weren't on your list.
 
