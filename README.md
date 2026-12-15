@@ -103,28 +103,11 @@ These rules override everything else in the skill:
 - **Recommended connectors:** before your first search, connect **Indeed** (and **Dice** for tech roles) under Customize → Connectors, plus **Gmail** or **Outlook** so it can read your job-alert emails and spot recruiter replies. The agent uses them automatically. They add to LinkedIn and Glassdoor; they don't replace them.
 - **Your resume** (PDF, Word, or pasted text). Optionally your LinkedIn profile saved as a PDF (Claude can't open LinkedIn profile links).
 
-## Installation
+## Getting it
 
-### Claude Code (from GitHub)
-
-This repository is both the plugin and a one-plugin marketplace.
-
-```bash
-claude plugin marketplace add coder38/job-application-agent
-claude plugin install job-application-agent@job-application-agent
-```
-
-Or from inside a session:
-
-```
-/plugin marketplace add coder38/job-application-agent
-/plugin install job-application-agent@job-application-agent
-```
-
-### Claude app (claude.ai web and desktop, including Cowork)
-
-- **As a plugin:** download `roleharbor-plugin.zip` from the latest release, then Customize → Plugins → Add → **Upload plugin**. You can also add this GitHub repository as a marketplace under Customize → Plugins.
-- **As a skill only:** download `roleharbor-skill.zip` from the latest release (or build it the same way), then Customize → Skills → **+** → Create skill → **Upload a skill**. Skills work on every plan, including Free.
+- **Claude plugin directory:** find RoleHarbor in the directory and add it from there (once it's listed).
+- **Claude Code:** this repository is both the plugin and a one-plugin marketplace. Add the repository `coder38/job-application-agent` as a plugin marketplace, then add the job-application-agent plugin from it.
+- **Claude app (claude.ai web and desktop):** the latest GitHub release has `roleharbor-plugin.zip` (add it under Customize → Plugins) and `roleharbor-skill.zip` (add it under Customize → Skills; skills work on every plan, including Free).
 
 On Team and Enterprise plans, an admin may need to allow uploaded plugins or skills.
 

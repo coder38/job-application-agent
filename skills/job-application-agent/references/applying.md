@@ -1,6 +1,6 @@
 # Building the resume file and filling the form
 
-Part of the job-application-agent skill. Read this after the user replies "Approved" and before opening any application form. Section numbers refer to SKILL.md.
+Part of the job-application-agent skill. Read this after the user replies "Approved" and before opening any application form. Section numbers refer to the main SKILL file.
 
 1. **Build the resume once.** Produce the complete tailored resume as a one-page PDF where the content allows (two pages for long careers), using the available PDF or Word skills. Start compact (letter size, 0.5 inch margins, 9–10 pt body text, single-line skill rows). Render once; if it spills over, shrink spacing and font together in one step, then check once more. Re-run the section 4 consistency check on the exported file. The user saves it and uploads it.
 2. **Use the latest approved tailored file for this job.** Don't ask which resume to use, and never reuse another job's tailored version. Record which file went with which job (job ID or page, date, file name, approval state) in the tracker.

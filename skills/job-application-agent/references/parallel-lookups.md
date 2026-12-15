@@ -1,6 +1,6 @@
 # Parallel lookups (Deep mode)
 
-Part of the job-application-agent skill. Use this in **Deep** mode, or when the user asks for a faster search, if you can launch helper agents (a tool such as Agent or Task is available). Otherwise do the same lookups yourself, one after another, as described in `search.md`.
+Part of the job-application-agent skill. Use this in **Deep** mode, or when the user asks for a faster search, if you can launch helper agents (a tool such as Agent or Task is available). Otherwise do the same lookups yourself, one after another, as described in `references/search.md`.
 
 ## What to hand off, and what to keep
 
@@ -32,7 +32,7 @@ Launch all helpers at once, in a single turn, and keep driving the browser sourc
 
 ## Using the results
 
-- Merge helper rows with your own results and remove duplicates (`search.md`, 2c).
+- Merge helper rows with your own results and remove duplicates (`references/search.md`, 2c).
 - Open and read in full every posting you shortlist, as usual. Helper rows are leads, not verified results.
 - Spot-check one H-1B figure per helper against its source before relying on it.
 - In the coverage line, count helper searches like any other source, and say which lookups ran in parallel.

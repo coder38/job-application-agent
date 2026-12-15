@@ -1,6 +1,6 @@
 # Independent resume check
 
-Part of the job-application-agent skill. Use this after drafting a tailored resume and before showing it to the user (section 4 of SKILL.md), and again on the exported file before applying.
+Part of the job-application-agent skill. Use this after drafting a tailored resume and before showing it to the user (section 4 of the main SKILL file), and again on the exported file before applying.
 
 ## Why it's separate
 

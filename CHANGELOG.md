@@ -2,6 +2,10 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.3.2] - 2026-12-15
+
+- Directory policy: the README describes how to get the plugin in words, with no install commands. Skill files refer to each other by path (`references/search.md`) so file names don't read as web domains, and a bare domain was removed.
+
 ## [0.3.1] - 2026-12-13
 
 - Directory policy: the skill's files now say "job page" instead of "link" or URL, and "save" instead of "download". The README no longer names the manifest files or developer commands, and .gitignore drops editor-settings and profile lines the automatic check flagged. Behavior is unchanged.
