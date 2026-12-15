@@ -105,11 +105,7 @@ These rules override everything else in the skill:
 
 ## Getting it
 
-- **Claude plugin directory:** find RoleHarbor in the directory and add it from there (once it's listed).
-- **Claude Code:** this repository is both the plugin and a one-plugin marketplace. Add the repository `coder38/job-application-agent` as a plugin marketplace, then add the job-application-agent plugin from it.
-- **Claude app (claude.ai web and desktop):** the latest GitHub release has `roleharbor-plugin.zip` (add it under Customize → Plugins) and `roleharbor-skill.zip` (add it under Customize → Skills; skills work on every plan, including Free).
-
-On Team and Enterprise plans, an admin may need to allow uploaded plugins or skills.
+RoleHarbor is listed in the Claude plugin directory. Each GitHub release also includes ready-made plugin and skill packages.
 
 ## Usage
 
@@ -159,7 +155,7 @@ See [PRIVACY.md](PRIVACY.md) for details.
 
 | Problem | Fix |
 | --- | --- |
-| The agent doesn't follow these steps | Check the plugin or skill is enabled, and start with "Use the job application agent skill". |
+| The agent doesn't follow these steps | Check the plugin or skill is turned on, and start with "Use the job application agent skill". |
 | It only searches Indeed | Use the Claude desktop app (paid plan) so it can use the built-in browser. |
 | "I can't see your LinkedIn" | Attach your LinkedIn profile as a PDF; for LinkedIn jobs, sign in to LinkedIn in the app's browser. |
 | A job link shows an error | Tell the agent which link failed; it will find the direct posting or the company careers page. |
