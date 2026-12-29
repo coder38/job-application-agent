@@ -2,6 +2,10 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.4.3] - 2026-12-29
+
+- Leaner main skill file: about a third shorter, with no features removed. Detail that was repeated in the reference files now lives only there (sponsorship ranking and the knockout signal moved into the search guide), so every chat loads less text.
+
 ## [0.4.2] - 2026-12-29
 
 - The independent resume check now reviews every draft as a recruiter who fills that exact role in that field (a new ROLE input), flagging field-specific red flags such as credential wording, titles that don't map to the field, and missing must-have terms the evidence supports. Every flagged issue is still fixed before the user sees the draft.

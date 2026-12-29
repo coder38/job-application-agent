@@ -12,7 +12,7 @@ Keep one application tracker per user so nothing is applied to twice and follow-
   - **Salary entered:** the exact figure or range typed into the form, or "not asked".
   - **Referral:** asked (who), drafted, none found, or skipped by user.
   If any is unknown, ask the user in the same message that confirms submission; never guess or leave it blank silently.
-- **When an employer responds:** record the Response date and the outcome, and compute days from applying. For rejections, copy the employer's stated reason if any; otherwise follow the knockout signal under Sponsorship in the main SKILL file, section 2.
+- **When an employer responds:** record the Response date and the outcome, and compute days from applying. For rejections, copy the employer's stated reason if any; otherwise follow the knockout signal in `references/search.md` (2c, sponsorship history).
 - **Status values:** Considering, Skipped (reason), Awaiting approval, Ready to submit, Applied, Interviewing, Offer, Rejected, Withdrawn.
 - **When to write:**
   - After the results table: add the selected role and backups as Considering. Add skipped roles only if the user wants them logged.
