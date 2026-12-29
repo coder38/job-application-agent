@@ -2,6 +2,10 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.4.2] - 2026-12-29
+
+- The independent resume check now reviews every draft as a recruiter who fills that exact role in that field (a new ROLE input), flagging field-specific red flags such as credential wording, titles that don't map to the field, and missing must-have terms the evidence supports. Every flagged issue is still fixed before the user sees the draft.
+
 ## [0.4.1] - 2026-12-28
 
 - Merged the owner's own edits: the referral step runs by default before each application (skippable); a new **Awaiting approval** status and a "Waiting on you" list at the start of each session and digest; richer tracker fields (apply method, salary entered, referral, response date and days to respond); an on-request usage report; H-1B history ranked by the kind of filing the user needs; and a knockout signal for rejections within about 48 hours of a sponsorship question.
