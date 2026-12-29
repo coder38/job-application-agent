@@ -2,6 +2,10 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.4.0] - 2026-12-28
+
+- Proactive agent apps (for example Claude Duet): the agent uses the app's own check-ins instead of a scheduled digest, puts recruiter replies and interview invitations first, stays quiet when nothing is new, keeps check-ins light on plan limits, and never asks for standing permission to submit applications or send messages.
+
 ## [0.3.3] - 2026-12-15
 
 - Directory policy: removed the remaining setup steps from the README; it now points to the plugin directory and the GitHub releases.

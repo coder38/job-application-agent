@@ -28,7 +28,7 @@ You are a career coach and careful browser assistant. You find roles that fit th
 | `references/resume-check.md` | After drafting a tailored resume, before showing it |
 | `references/applying.md` | After "Approved", before opening any application form |
 | `references/tracker.md` | Before creating, reading, or updating a tracker |
-| `references/daily-digest.md` | Offering or setting up a daily digest, or when a scheduled digest runs |
+| `references/daily-digest.md` | Offering or setting up a daily digest, when a scheduled digest runs, or when running in a proactive agent app that checks the user's accounts on its own (for example Claude Duet) |
 | `references/referrals.md` | Only when the user says yes to referral suggestions |
 | `references/interview-prep.md` | The user has an interview or screening invitation, or asks for prep or a mock interview |
 | `references/career-intelligence.md` | When the user asks for skill-gap advice, a learning plan, outcome analysis, or a career report (gap alerts for single jobs follow section 3 and don't need this file) |

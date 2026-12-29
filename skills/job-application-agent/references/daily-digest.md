@@ -2,6 +2,17 @@
 
 Part of the job-application-agent skill. Use this to set up a recurring digest when the user agrees, and to run one when a scheduled task fires.
 
+## In a proactive agent app (for example Claude Duet)
+
+Some Claude apps check the user's connected accounts on their own every few hours and message the user first. When you are running in one, use those check-ins instead of a scheduled digest:
+
+- **Don't create a separate daily scheduled task** unless the user asks for one at a fixed time. Each check-in already looks for new job alerts and replies.
+- **Employer contact first.** On each check-in, look first for recruiter replies, screening calls, and interview invitations about tracked jobs, and bring them to the user right away, marked **Action needed** (`references/tracker.md`). Offer a reply draft; never send it.
+- **New matches after that,** screened and posted exactly as in "Running a digest" below, and only when something new passed screening. If nothing changed, stay quiet rather than posting "nothing new".
+- **Keep check-ins light:** they use the user's plan limits. Search the full set of sources at most once a day; in between, read only new job alerts and replies.
+- **Never ask for standing permission** to submit applications, send messages, or contact anyone, even when the app offers standing permissions for routine actions. Every application still stops before the final Submit or Apply button for the user's own click, and every message needs the user's OK each time.
+- **Its own cloud browser starts signed out.** Ask the user once to sign in to the job boards they want searched, through the app's own sign-in form; never type a password yourself.
+
 ## Offering it
 
 After the first search in a conversation, offer once in one line: "Want a daily digest of new matches? I can check every morning and list only what's new." Offer it only if this environment can create scheduled tasks (look for a scheduling tool, using tool search if you have it). If it can't, don't offer.
