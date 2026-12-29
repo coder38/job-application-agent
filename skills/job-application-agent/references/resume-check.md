@@ -26,12 +26,13 @@ One check per draft. If you revise the draft after the user's feedback, re-check
 > 3. **Every number** (counts, percentages, money, team sizes, years) must come from MASTER or ANSWERS. Flag any estimate or invented metric.
 > 4. **Level and scope:** flag wording that inflates the person's role (led vs supported, architected vs contributed, owned vs participated, people management not shown in evidence) or turns a personal or learning project into professional experience.
 > 5. **Work-authorization statements** must match ANSWERS exactly.
-> 6. **Style:** flag filler ("responsible for", "worked on", "helped with", "various", "successfully", "utilize", "team player", "results-driven", "proven track record") and keyword stuffing.
+> 6. **Recruiter skim:** read the top third the way a recruiter does in a few seconds. Flag a headline longer than one short line or stuffed with pipe-separated phrases, explanatory or italic notes under a job title ("formally promoted later", "performed duties since"), a promotion shown as a note instead of stacked titles with their own dates, inconsistent date formats, and anything a recruiter would have to stop and work out.
+> 7. **Style:** flag filler ("responsible for", "worked on", "helped with", "various", "successfully", "utilize", "team player", "results-driven", "proven track record") and keyword stuffing.
 >
-> Don't rewrite the resume and don't judge whether it's persuasive. Reply with a table: line (quoted), issue type (fact, unsupported skill, invented number, inflated scope, authorization, style), what the evidence says (quote it, or "no evidence"), and a suggested truthful fix. If everything checks out, reply "No issues found" and list anything you couldn't verify.
+> Don't rewrite the resume and don't judge whether it's persuasive. Reply with a table: line (quoted), issue type (fact, unsupported skill, invented number, inflated scope, authorization, recruiter skim, style), what the evidence says (quote it, or "no evidence"), and a suggested truthful fix. If everything checks out, reply "No issues found" and list anything you couldn't verify.
 
 ## Using the result
 
-- Fix every fact, unsupported-skill, invented-number, inflated-scope, and authorization issue before showing the draft. Where the fix needs information only the user has, ask a short yes/no question instead of guessing.
+- Fix every fact, unsupported-skill, invented-number, inflated-scope, authorization, and recruiter-skim issue before showing the draft. Where the fix needs information only the user has, ask a short yes/no question instead of guessing.
 - Fix style issues unless the user chose that wording.
 - In the draft you show the user, add one line: "Independent truth check: N issues found and fixed" (or "no issues found"), and list anything the checker couldn't verify.

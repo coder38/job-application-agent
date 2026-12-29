@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.4.1] - 2026-12-28
+
+- Merged the owner's own edits: the referral step runs by default before each application (skippable); a new **Awaiting approval** status and a "Waiting on you" list at the start of each session and digest; richer tracker fields (apply method, salary entered, referral, response date and days to respond); an on-request usage report; H-1B history ranked by the kind of filing the user needs; and a knockout signal for rejections within about 48 hours of a sponsorship question.
+- Recruiter skim: the independent checker now also flags long or keyword-stuffed headlines, explanatory notes under job titles, and promotions shown as notes. Resume standards add a short-headline rule and show promotions as stacked titles with their own dates, with earlier duties in a dated bullet.
+
 ## [0.4.0] - 2026-12-28
 
 - Proactive agent apps (for example Claude Duet): the agent uses the app's own check-ins instead of a scheduled digest, puts recruiter replies and interview invitations first, stays quiet when nothing is new, keeps check-ins light on plan limits, and never asks for standing permission to submit applications or send messages.
